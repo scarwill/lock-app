@@ -11,7 +11,7 @@ Status: ✅ done · 🟡 partly done · ⬜ not started · ⏸️ later · ❌ r
 | E | Exam Countdown | ✅ |
 | F | Fake crash / kids screen | ❌ |
 | G | Make your own questions (by hand) | ✅ |
-| G-AI | Photo/PDF to questions with AI | ⏸️ after the app is final |
+| G-AI | Photo/PDF and YouTube video to questions with AI | ⏸️ after the app is final |
 | H | Ads | ⬜ |
 | I | Kids Lock | ✅ |
 | J | Previous year papers (PYQ) for all exams | ⬜ |
@@ -64,6 +64,15 @@ Removed from the plan.
   - "This question is wrong" button
   - Gemini Flash-Lite on the paid tier, key kept on a server (never in the app)
   - Before building: test cost and quality on 10 real pages, then set the price
+- ⏸️ YouTube video link, same AI server (Gemini takes the link directly, no download):
+  - 🎓 Explain video: short notes, key points and formulas, each with a timestamp
+    ("12:30: Newton's third law") that opens the video at that point. Hindi/Hinglish too.
+  - 📝 Make quiz from video: 10-20 MCQs from the lecture, shown first on locked apps for 3 days,
+    each tagged "▶️ Video 12:30" so a wrong answer leads back to that part.
+  - Every 30 minutes of video = 1 scan; max 1-2 hours per video. Rough cost ₹2-8 per hour.
+  - Public videos only (not private, unlisted or paid courses).
+  - Paid feature with 1 free trial, like photo/PDF.
+  - Pitch: "Watch the lecture, take the quiz, unlock your phone."
 
 ## H. Ads ⬜
 - Watch an ad to skip the quiz, as many times as the user wants. One skip opens the app for 15 minutes.
